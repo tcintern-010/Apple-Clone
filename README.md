@@ -37,4 +37,4 @@ Just open `index.html` in a browser, or serve it locally:
 
 
 ## Deployment
-Deployed on [Vercel](https://vercel.com) as a static site.
+Deployed on https://apple-clone-eight-lime.vercel.app/ as a static site.
